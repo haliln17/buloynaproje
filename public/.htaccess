@@ -1,0 +1,10 @@
+Options -Indexes
+
+RewriteEngine On
+
+# Serve existing static files directly (css, js, images, fonts...)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Everything else → front controller
+RewriteRule ^ index.php [L,QSA]

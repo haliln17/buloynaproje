@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:hizliresim.com)",
+      "WebFetch(domain:i.hizliresim.com)",
+      "Bash(python3:*)",
+      "Bash(python --version 2>&1 || py --version 2>&1 || where python 2>&1 || where py 2>&1)",
+      "Bash(/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps/python.exe:*)",
+      "Bash(php:*)",
+      "Bash(cd:*)",
+      "Bash(cd C:\\\\Users\\\\Administrator\\\\Desktop\\\\Bul Oyna:*)",
+      "Bash(\"C:\\\\xampp\\\\php\\\\php.exe\":*)",
+      "Bash(del:*)",
+      "Bash(ls yok:*)",
+      "Bash(printf:*)",
+      "Bash(where php:*)",
+      "Bash(C:\\\\xampp\\\\php\\\\php.exe:*)",
+      "Bash('/c/xampp/php/php.exe':*)",
+      "Bash(echo Raw response above:*)",
+      "Bash(tail:*)",
+      "Bash(head:*)"
+    ]
+  }
+}

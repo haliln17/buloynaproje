@@ -1,0 +1,38 @@
+{
+  "name": "Buloyna - Oyuncu Bul",
+  "short_name": "Buloyna",
+  "description": "Yakınındaki oyuncuları ve oyun arkadaşlarını bul",
+  "start_url": "/kesfet",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "lang": "tr",
+  "categories": ["games", "social"],
+  "icons": [
+    {
+      "src": "/assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Keşfet",
+      "url": "/kesfet",
+      "description": "Yakınındaki ilanları keşfet"
+    },
+    {
+      "name": "İlan Ver",
+      "url": "/ilan/olustur",
+      "description": "Yeni ilan oluştur"
+    }
+  ]
+}
